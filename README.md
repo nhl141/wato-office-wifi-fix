@@ -3,11 +3,12 @@
 ## TLDR Installation steps
 ### Windows
 1. Open powershell as administrator
-2. Clone this repo someewhere
+2. Clone this repo 
 3. run the `run.ps1` script
 ### Linux
 1. Open bash shell
-2. run `run.sh`
+2. Clone this repo
+3. run `run.sh`
 
 NOTE: This requires nmcli; most linux distros have this by default
 
