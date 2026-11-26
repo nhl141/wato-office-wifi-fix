@@ -4,7 +4,7 @@
 ### Windows
 1. Open powershell as administrator
 2. Clone this repo 
-3. run the `run.ps1` script
+3. run `run.ps1` 
 ### Linux
 1. Open bash shell
 2. Clone this repo
